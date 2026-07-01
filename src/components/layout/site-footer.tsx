@@ -39,7 +39,7 @@ export function SiteFooter() {
         </div>
         <p className="mt-8 text-xs text-muted-foreground">
           © {new Date().getFullYear()} Adam Fryer. Built with Vite, React, ECharts &amp;
-          MapLibre. Not affiliated with any government agency.
+          MapLibre.
         </p>
       </div>
     </footer>

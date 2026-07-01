@@ -17,7 +17,7 @@ export function SiteHeader() {
           </span>
           <span className="text-[15px] font-semibold tracking-tight">Adam Fryer</span>
           <span className="hidden text-xs text-muted-foreground sm:inline">
-            · Canada &amp; BC analytics
+            · Dashboard Portfolio
           </span>
         </Link>
 
