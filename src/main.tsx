@@ -19,6 +19,7 @@ const queryClient = new QueryClient({
 
 const router = createRouter({
   routeTree,
+  basepath: '/dashboard',
   context: { queryClient },
   scrollRestoration: true,
   defaultNotFoundComponent: () => (
@@ -27,7 +28,7 @@ const router = createRouter({
       <h1 className="mt-4 font-display text-2xl font-semibold">Page not found</h1>
       <p className="mt-2 text-muted-foreground">
         That route doesn&apos;t exist. Head back to the{' '}
-        <a href="/" className="text-primary underline-offset-4 hover:underline">
+        <a href="/dashboard" className="text-primary underline-offset-4 hover:underline">
           overview
         </a>
         .

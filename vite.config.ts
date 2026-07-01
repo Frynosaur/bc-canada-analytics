@@ -6,6 +6,7 @@ import path from 'node:path'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/dashboard/',
   plugins: [
     // Router plugin must come before the React plugin.
     tanstackRouter({ target: 'react', autoCodeSplitting: true }),
@@ -18,6 +19,9 @@ export default defineConfig({
     },
   },
   build: {
+    // Nest output under dashboard/ so it lines up with the /dashboard/ base path
+    // when served from the root of the Vercel deployment.
+    outDir: 'dist/dashboard',
     // Keep large viz libs in their own chunks for a lean initial load.
     rollupOptions: {
       output: {
